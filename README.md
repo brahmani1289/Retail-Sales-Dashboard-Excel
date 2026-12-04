@@ -25,5 +25,3 @@ This project analyzes retail sales data using Microsoft Excel and provides busin
 - Retail_Sales_Dashboard.xlsx
 - Dashboard Screenshot.png
 
-## Author
-Naga Satya Brahmani Vutukuri
